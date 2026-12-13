@@ -22,8 +22,9 @@ des classes dérivées qui la spécialisent, et un traitement uniforme de tous l
 |---------|-------|---------|
 | `employes.py` | Calcul de salaires | `Employe`, `Manager`, `Developpeur` |
 | `bibliotheque.py` | Gestion d'une bibliothèque | `Document`, `Livre`, `Magazine`, `Bibliotheque` |
+| `tests/` | Tests automatisés | `test_employes.py`, `test_bibliotheque.py` |
 
-Les deux fichiers sont indépendants.
+Les deux exercices sont indépendants.
 
 ## Utilisation
 
@@ -34,6 +35,17 @@ cd tp3
 python employes.py
 python bibliotheque.py
 ```
+
+## Tests
+
+Depuis la racine du projet :
+
+```bash
+python -m unittest -v
+```
+
+Les tests vérifient les calculs de salaire, les validations, le polymorphisme,
+l'affichage des documents et la recherche dans la bibliothèque.
 
 ## Exercice 1 — Employés (`employes.py`)
 
